@@ -1,8 +1,8 @@
 # AIR-QUALITY-DASHBORD-AND-DATA-ANALYSIS
 
-# 📊 Health Risk Analysis Dashboard
+#  Health Risk Analysis Dashboard
 
-## 📌 Overview
+##  Overview
 
 This project is a **GUI-based Health Risk Analysis Dashboard** designed to analyze and visualize air quality data and its impact on human health. The dashboard provides **interactive visualizations** and insights to help users understand pollution levels and associated health risks across different locations.
 
@@ -10,18 +10,18 @@ It enables comparison between cities, identifies trends, and supports data-drive
 
 ---
 
-## 🧠 Features
+##  Features
 
-* ✅ Interactive dashboard for air quality analysis
-* ✅ Multi-city comparison of pollution levels
-* ✅ Real-time or dataset-based visualization
-* ✅ Health risk indicators based on AQI levels
-* ✅ User-friendly graphical interface
-* ✅ Dynamic charts and graphs
+*  Interactive dashboard for air quality analysis
+* Multi-city comparison of pollution levels
+* Real-time or dataset-based visualization
+*  Health risk indicators based on AQI levels
+*  User-friendly graphical interface
+*  Dynamic charts and graphs
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Programming Language:** Python
 * **Libraries:** Pandas, NumPy
@@ -31,7 +31,7 @@ It enables comparison between cities, identifies trends, and supports data-drive
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```id="w1s4lq"
 Health-Risk-Dashboard/
@@ -48,7 +48,7 @@ Health-Risk-Dashboard/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 1. Clone the repository:
 
@@ -70,7 +70,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Usage
+##  Usage
 
 Run the dashboard application:
 
@@ -86,7 +86,7 @@ streamlit run src/dashboard.py
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 The dashboard uses air quality datasets containing:
 
@@ -99,7 +99,7 @@ Data can be sourced from open platforms like government APIs or research dataset
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 
 * Identifies high-risk pollution zones
 * Tracks trends in air quality over time
@@ -108,22 +108,12 @@ Data can be sourced from open platforms like government APIs or research dataset
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 
-* 🔹 Real-time API integration for live data
-* 🔹 Mobile-friendly dashboard version
-* 🔹 Predictive analytics using machine learning
-* 🔹 Cloud deployment (Streamlit Cloud / AWS)
+*  Real-time API integration for live data
+*  Mobile-friendly dashboard version
+*  Predictive analytics using machine learning
+*  Cloud deployment (Streamlit Cloud / AWS)
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository
-2. Create a new branch
-3. Make your changes
-4. Submit a pull request
 
 
